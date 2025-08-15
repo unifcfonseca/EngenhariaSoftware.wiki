@@ -18,6 +18,6 @@ A StudyUpp é uma plataforma para centralizar e organizar o conteúdo das discip
 
 
 Alunos:
-Caio Panta Leão de Souza Fonseca - R.A:24.223.007-6
-Pedro da Silva Cunha - R.A:24.223.088-6
-Vitor Monteiro Vianna - R.A:22.223.085-6
+- Caio Panta Leão de Souza Fonseca - R.A:24.223.007-6
+- Pedro da Silva Cunha - R.A:24.223.088-6
+- Vitor Monteiro Vianna - R.A:22.223.085-6
