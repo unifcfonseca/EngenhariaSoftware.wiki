@@ -1,4 +1,6 @@
 # StudyUpp 
+<img width="661" height="361" alt="image" src="https://github.com/user-attachments/assets/4521b17b-9e26-40d9-bca4-0a12fd9b42b7" />
+
 A StudyUpp é uma plataforma para centralizar e organizar o conteúdo das disciplinas de graduações onde o universitário pode filtrar por matéria e instituição de ensino superior.  
 
 ### Qual problema ou necessidade o produto busca resolver?
