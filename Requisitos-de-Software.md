@@ -1,9 +1,15 @@
 ## Requisitos Funcionais (RF)
-- RF1: O sistema deve permitir o cadastro de Alunos e Professores Universitários com dados pessoais (Nome, Endereço, E-mail, Senha, telefone, Universidade)
-- RF2: O sistema deve permitir o upload, edição e exclusão de vídeos pelos usuários.
-- RF3: O sistema deve permitir a pesquisa de videoaulas com filtros de matéria e universidade.
-- RF4: O sistema deve permitir a visualização das videoaulas.
-- RF5: O sistema deve permitir a organização das videoaulas por matéria.
+- RF1: O sistema deve permitir o cadastro de Alunos Universitários com dados pessoais (Nome, Endereço, E-mail, Senha, telefone, Universidade) 
+- RF2: O sistema deve permitir o cadastro de Professores Universitários com dados pessoais (Nome, Endereço, E-mail, Senha, telefone, Universidade)
+- RF3: O sistema deve permitir o upload pelos usuários.
+- RF4: O sistema deve permitir a edição pelos usuários.
+- RF5: O sistema deve permitir a exclusão de vídeos pelos usuários.
+- RF6: O sistema deve permitir a pesquisa de videoaulas com filtros de matéria e universidade.
+- RF7: O sistema deve permitir a visualização das videoaulas para professores e alunos.
+- RF8: O sistema deve permitir a organização das videoaulas por matéria.
+
+
+
 
 ## Requisitos Não Funcionais (RNF)
 - RNF1: O sistema deve filtrar a pesquisa de videoaulas corretamente de acordo com as matérias e universidades.
@@ -20,5 +26,5 @@
 - RT2: O sistema deve utilizar firebase.
 
 ## Regras de Negócio
-- RN1: O Usuário deve estar matriculado em uma universidade. (RF1, RNF8) 
+- RN1: O Usuário deve ter vinculo ativo em uma universidade. (RF1, RNF8) .
 
