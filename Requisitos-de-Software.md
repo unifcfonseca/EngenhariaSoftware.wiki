@@ -14,3 +14,11 @@
 - RNF6: O sistema deve guardar o progresso do usuário em videoaulas em caso de falha por parte do sistema ou do usuário.
 - RNF7: Todas as senhas devem ser armazenadas com hash criptográfico.
 - RNF8: Todo cadastro do usuário deve ser validado pela universidade respectiva.
+
+## Restrições Técnicas 
+- RT1: O sistema deve ser desenvolvido em Python, html e css.
+- RT2: O sistema deve utilizar firebase.
+
+## Regras de Negócio
+- RN1: O Usuário deve estar matriculado em uma universidade. (RF1, RNF8) 
+
