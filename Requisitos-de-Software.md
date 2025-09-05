@@ -1,11 +1,11 @@
-Requisitos Funcionais (RF)
+## Requisitos Funcionais (RF)
 - RF1: O sistema deve permitir o cadastro de Alunos e Professores Universitários com dados pessoais (Nome, Endereço, E-mail, Senha, telefone, Universidade)
 - RF2: O sistema deve permitir o upload, edição e exclusão de vídeos pelos usuários.
 - RF3: O sistema deve permitir a pesquisa de videoaulas com filtros de matéria e universidade.
 - RF4: O sistema deve permitir a visualização das videoaulas.
 - RF5: O sistema deve permitir a organização das videoaulas por matéria.
 
-Requisitos Não Funcionais (RNF)
+## Requisitos Não Funcionais (RNF)
 - RNF1: O sistema deve filtrar a pesquisa de videoaulas corretamente de acordo com as matérias e universidades.
 - RNF2: O sistema deve filtrar as videoaulas em até 2 segundos.
 - RNF3: O sistema deve suportar 10.000 acessos simultâneos sem degradação perceptível.
