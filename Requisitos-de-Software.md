@@ -7,7 +7,6 @@
 - RF6: O sistema deve permitir a exclusão de vídeos pelos usuários.
 - RF7: O sistema deve permitir a pesquisa de videoaulas com filtros de matéria e universidade.
 - RF8: O sistema deve permitir a visualização das videoaulas para professores e alunos.
-- RF9: O sistema deve permitir a organização das videoaulas por matéria.
 
 
 ## Requisitos Não Funcionais (RNF)
