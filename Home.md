@@ -21,3 +21,4 @@ Alunos:
 - Caio Panta Leão de Souza Fonseca - R.A:24.223.007-6
 - Pedro da Silva Cunha - R.A:24.223.088-6
 - Vitor Monteiro Vianna - R.A:22.223.085-6
+- Lucca Yuji Marzzulli Ito - R.A: 24.123.058-0
