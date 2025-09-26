@@ -1,0 +1,11 @@
+P1: Cadastro de Usuário
+* UC-01
+
+P2: Professor adicionar aula
+* UC-02, UC-07
+
+P3: Visualizar aula
+* UC-05, UC-06, UC-07
+
+P4 : Visualizar Estatísticas
+* UC-07
