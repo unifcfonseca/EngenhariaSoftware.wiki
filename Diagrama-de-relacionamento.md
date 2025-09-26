@@ -11,6 +11,7 @@
 ### P4 : Visualizar Estatísticas
 <img width="1199" height="297" alt="image" src="https://github.com/user-attachments/assets/2ec73f97-1614-4558-86e4-113cb04067e7" />
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Processos de Negócio vs Casos de Uso
 <img width="361" height="104" alt="image" src="https://github.com/user-attachments/assets/bc6397b1-7cdf-4390-a42e-712a1aa3a1b1" />
