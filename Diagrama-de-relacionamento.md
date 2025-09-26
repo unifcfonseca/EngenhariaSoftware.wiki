@@ -1,3 +1,6 @@
+
+![alt](<img width="1111" height="442" alt="image" src="https://github.com/user-attachments/assets/c3737e5a-58e0-4118-9abb-f2ad885a4807" />)
+
 ## Processos de Negócio vs Casos de Uso
 ###  P1: Cadastro de Usuário
 * UC-01
