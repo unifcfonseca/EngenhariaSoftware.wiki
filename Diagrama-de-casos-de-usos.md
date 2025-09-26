@@ -7219,7 +7219,7 @@ href="file:///C:/Users/pedro/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -7447,9 +7447,9 @@ ol
 ul
 	{margin-bottom:0cm;}
 -->
-</style>
+
 <!--[if gte mso 10]>
-<style>
+
  /* Style Definitions */
  table.MsoNormalTable
 	{mso-style-name:"Tabela normal";
@@ -7494,7 +7494,7 @@ table.MsoTableGrid
 	mso-hansi-theme-font:minor-latin;
 	mso-ansi-language:EN-US;
 	mso-fareast-language:EN-US;}
-</style>
+
 <![endif]-->
 </head>
 
