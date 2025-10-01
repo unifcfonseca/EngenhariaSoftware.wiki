@@ -928,9 +928,9 @@ Função | Acionar novos   usuário na plataforma para que possam consumir e adi
 Atores | Aluno,   Professor
 Pré-condição | Ser aluno ou   professor de uma universidade
 Pós-condição | Acesso a   plataforma
-Fluxo   principal | 1.         Acessar a plataforma   2.         O sistema inicia na pagina de login, que contém   um botão “cadastrar-se”   3.         O usuário se cadastra especificando se é aluno   ou professor, e o e-mail institucional   4.         O usuário envia os dados com o botão “enviar”   5.         O usuário confirma o e-mail utilizado
+Fluxo   principal | 1. Acessar a plataforma <br> 2. O sistema inicia na pagina de login, que contém um botão “cadastrar-se” <br> 3. O usuário se cadastra especificando se é aluno ou professor, e o e-mail institucional <br> 4. O usuário envia os dados com o botão “enviar” <br> 5. O usuário confirma o e-mail utilizado |
 Fluxo   Alternativo | -
-Fluxo Exceção | 4a. Caso o   usuário não tenha fornecido algum dado o sistema exibe uma mensagem de erro.   5a. Caso o   usuário não confirme o e-mail o cadastro não é concluído
+Fluxo Exceção | 4a. Caso o usuário não tenha fornecido algum dado o sistema exibe uma mensagem de erro. <br> 5a. Caso o usuário não confirme o e-mail o cadastro não é concluído |
 
 
 
@@ -1861,15 +1861,15 @@ table.MsoTableGrid
 <!--StartFragment-->
 
 
-Identificação | UC-02 Upload   de videoaula
+Identificação | UC-02 Upload de videoaula
 -- | --
-Função | Para que os   professores possam adicionar as aulas que os alunos vão consumir na   plataforma
+Função | Para que os professores possam adicionar as aulas que os alunos vão consumir na plataforma
 Atores | Professor
-Pré-condição | Ser um   professor cadastrado e logado
-Pós-condição | Aula fica   acessível na plataforma
-Fluxo   principal | 1-        Usuário do tipo “professor” tem um botão no   topo do header “upload”   2-        Ao acessar o upload fornece os dados:   - Título da aula   - Descrição da aula   - Matéria da aula   - Exercícios (opcionais)   - O vídeo contendo a aula           3-    O usuário envia os dados com o botão “enviar”
-Fluxo   Alternativo |  
-Fluxo Exceção | 1a. Caso um   aluno tente acessar essa página diretamente pela URL, mostra uma mensagem de   acesso negado.   3a. Caso o   professor não tenha adiciona algum campo obrigatório retorna uma mensagem de   erro
+Pré-condição | Ser um professor cadastrado e logado
+Pós-condição | Aula fica acessível na plataforma
+Fluxo   principal | 1- Usuário do tipo “professor” tem um botão no topo do header “upload” <br> 2- Ao acessar o upload fornece os dados: <br>  - Título da aula <br>  - Descrição da aula <br>  - Matéria da aula <br>  - Exercícios (opcionais) <br>  - O vídeo contendo a aula <br> 3- O usuário envia os dados com o botão “enviar” |
+Fluxo   Alternativo | - 
+Fluxo Exceção | 1a. Caso um aluno tente acessar essa página diretamente pela URL, mostra uma mensagem de acesso negado. <br> 3a. Caso o professor não tenha adiciona algum campo obrigatório retorna uma mensagem de erro
 
 
 
@@ -2803,15 +2803,15 @@ table.MsoTableGrid
 <!--StartFragment-->
 
 
-Identificação | UC-03 Edição   de videoaula
+Identificação | UC-03 Edição de videoaula
 -- | --
-Função | Caso o   professor identifique que existe um problema, inconsistência ou simplesmente   queira mudar algo em seu conteúdo já adicionado, ele pode atualizar
+Função | Caso o professor identifique que existe um problema, inconsistência ou simplesmente queira mudar algo em seu conteúdo já adicionado, ele pode atualizar
 Atores | Professor
-Pré-condição | Ser um   professor cadastrado e logado
-Pós-condição | Aula fica   acessível na plataforma com as novas a alterações
-Fluxo   principal | 1-         Usuário   do tipo “professor” tem um botão no topo do “minhas aulas”   2-        Ao acessar todas suas aulas são listadas com 2   botões, “editar”, “excluir”   3-        Ao apertar para editar tem um formulário   similar ao de upload, com os campos   - Título da aula   - Descrição da aula   - Matéria da aula   - Exercícios (opcionais)   - O vídeo contendo a aula            4- O usuário envia os dados com o   botão “enviar”
-Fluxo   Alternativo |  
-Fluxo Exceção | 1a. Caso um   aluno tente acessar essa página diretamente pela URL, mostra uma mensagem de   acesso negado.   3a. Caso o   professor tente enviar algum campo obrigatório vazio retorna uma mensagem de   erro
+Pré-condição | Ser um professor cadastrado e logado
+Pós-condição | Aula fica acessível na plataforma com as novas a alterações
+Fluxo   principal | 1-Usuário do tipo “professor” tem um botão no topo do “minhas aulas” <br> 2- Ao acessar todas suas aulas são listadas com 2 botões, “editar”, “excluir” <br> 3- Ao apertar para editar tem um formulário similar ao de upload, com os campos: <br> - Título da aula <br> - Descrição da aula <br> - Matéria da aula <br> - Exercícios (opcionais) <br>  - O vídeo contendo a aula <br> 4- O usuário envia os dados com o botão “enviar”
+Fluxo   Alternativo | - 
+Fluxo Exceção | 1a. Caso um aluno tente acessar essa página diretamente pela URL, mostra uma mensagem de acesso negado. <br> 3a. Caso o professor tente enviar algum campo obrigatório vazio retorna uma mensagem de erro. |
 
 
 
@@ -3744,15 +3744,15 @@ table.MsoTableGrid
 <!--StartFragment-->
 
 
-Identificação | UC-04   Exclusão de videoaula
+Identificação | UC-04 Exclusão de videoaula
 -- | --
-Função | Caso o   professor deseje excluir algum conteúdo que foi adicionado por ele de maneira   irreversível
+Função | Caso o professor deseje excluir algum conteúdo que foi adicionado por ele de maneira irreversível
 Atores | Professor
-Pré-condição | Ser um   professor cadastrado e logado
-Pós-condição | A aula deixa   de estar disponível na plataforma
-Fluxo   principal | 1-        Usuário do tipo “professor” tem um botão no   topo do “minhas aulas”   2-        Ao acessar todas suas aulas são listadas com 2   botões, “editar”, “excluir”   3-        Ao apertar para excluir aparece uma mensagem   de confirmação
-Fluxo   Alternativo |  
-Fluxo Exceção | 1a- Caso um   aluno tente acessar essa página diretamente pela URL, mostra uma mensagem de   acesso negado
+Pré-condição | Ser um professor cadastrado e logado
+Pós-condição | A aula deixa de estar disponível na plataforma
+Fluxo   principal | 1- Usuário do tipo “professor” tem um botão no topo do “minhas aulas” <br> 2- Ao acessar todas suas aulas são listadas com 2   botões, “editar”, “excluir” <br> 3- Ao apertar para excluir aparece uma mensagem de confirmação
+Fluxo   Alternativo | - 
+Fluxo Exceção | 1a- Caso um aluno tente acessar essa página diretamente pela URL, mostra uma mensagem de acesso negado.
 
 
 
@@ -4683,15 +4683,15 @@ table.MsoTableGrid
 <!--StartFragment-->
 
 
-Identificação | UC-05   Pesquisa de videoaulas por filtro de matérias
+Identificação | UC-05 Pesquisa de videoaulas por filtro de matérias
 -- | --
-Função | Para que   tanto os alunos quantos os professores possam encontrar as videoaulas de   maneira rápida, organizada e direta
-Atores | Aluno,   Professor
+Função | Para que tanto os alunos quantos os professores possam encontrar as videoaulas de maneira rápida, organizada e direta
+Atores | Aluno, Professor
 Pré-condição | Estar logado
-Pós-condição |  
-Fluxo   principal | 1-        Usuário acessa o botão de pesquisa   2-        Usuário tem acesso a um botão de filtros,   contendo os filtros    3-        Aperta o botão para buscar
-Fluxo   Alternativo |  
-Fluxo Exceção | 3a- Caso não tenha resultados   encontrados, avisa “sem resultados”
+Pós-condição |  -
+Fluxo   principal | 1- Usuário acessa o botão de pesquisa <br> 2- Usuário tem acesso a um botão de filtros, contendo os filtros <br> 3- Aperta o botão para buscar.
+Fluxo   Alternativo | - 
+Fluxo Exceção | 3a- Caso não tenha resultados encontrados, avisa “sem resultados”
 
 
 
@@ -5622,15 +5622,15 @@ table.MsoTableGrid
 <!--StartFragment-->
 
 
-Identificação | UC-06   Visualização de videoaula
+Identificação | UC-06 Visualização de videoaula
 -- | --
-Função | Permite que   os alunos ou professores possam ver as videoaulas presentes na plataforma
-Atores | Aluno,   Professor
+Função | Permite que os alunos ou professores possam ver as videoaulas presentes na plataforma
+Atores | Aluno, Professor
 Pré-condição | Estar logado
-Pós-condição | Contabiliza a   visualização do usuário na aula
-Fluxo   principal | 1-        O professor ou aluno busca pela aula desejada   2-        Abre uma página com o vídeo, descrição e   exercícios se disponíveis, além de um contador de visualização
-Fluxo   Alternativo | 1a – O professor ou aluno acha a aula   pela pagina incial, que contem algumas aulas de forma aleatória
-Fluxo Exceção |  
+Pós-condição | Contabiliza a visualização do usuário na aula
+Fluxo   principal | 1- O professor ou aluno busca pela aula desejada <br> 2- Abre uma página com o vídeo, descrição e exercícios se disponíveis, além de um contador de visualização.
+Fluxo   Alternativo | 1a – O professor ou aluno acha a aula pela pagina incial, que contem algumas aulas de forma aleatória
+Fluxo Exceção | - 
 
 
 
@@ -6560,15 +6560,15 @@ table.MsoTableGrid
 <!--StartFragment-->
 
 
-Identificação | UC-07 Login   de usuário
+Identificação | UC-07 Loginvde usuário
 -- | --
-Função | Condição para   que qualquer um (professor ou aluno) possa acessar e utilizar a plataforma
-Atores | Aluno,   Professor
-Pré-condição | Estar   cadastrado
-Pós-condição | Acesso a   plataforma
-Fluxo   principal | 1.         Acessar a plataforma   2.         O usuário fornece seu email e senha que já   foram cadastrados   3.         O usuário envia os dados com o botão “enviar”
+Função | Condição para que qualquer um (professor ou aluno) possa acessar e utilizar a plataforma
+Atores | Aluno, Professor
+Pré-condição | Estar cadastrado
+Pós-condição | Acesso a plataforma
+Fluxo   principal | 1. Acessar a plataforma <br> 2. O usuário fornece seu email e senha que já foram cadastrados <br> 3. O usuário envia os dados com o botão “enviar”.
 Fluxo   Alternativo | -
-Fluxo Exceção | 3a- Caso o   usuário não tenha cadastro retorna mensagem de erro   3b- Caso o   usuário não tenha email confirmado, retorna mensagem de erro
+Fluxo Exceção | 3a- Caso o usuário não tenha cadastro retorna mensagem de erro <br> 3b- Caso o usuário não tenha email confirmado, retorna mensagem de erro.
 
 
 
@@ -7502,15 +7502,15 @@ table.MsoTableGrid
 <!--StartFragment-->
 
 
-Identificação | UC-08 Exibir   estatística
+Identificação | UC-08 Exibir estatística
 -- | --
-Função | Condição para   que um (professor) possa visualizar as exibições de uma aula
+Função | Condição para que um (professor) possa visualizar as exibições de uma aula
 Atores | Professor
-Pré-condição | Estar   cadastrado
-Pós-condição | Acesso a   plataforma
-Fluxo   principal | 1.         Acessar a plataforma   2.         O usuário fornece seu email e senha que já   foram cadastrados   3.         O usuário envia os dados com o botão “enviar”   4.         Usuário acessa a aba “minhas aulas”   5.         Seleciona a aula que deseja visualizar com mais   detalhes   6.         Aguarda    7.         Visualiza as estatísticas
+Pré-condição | Estar cadastrado
+Pós-condição | Acesso a plataforma
+Fluxo   principal | 1. Acessar a plataforma <br> 2. O usuário fornece seu email e senha que já foram cadastrados <br> 3. O usuário envia os dados com o botão “enviar” <br> 4. Usuário acessa a aba “minhas aulas” <br> 5. Seleciona a aula que deseja visualizar com mais detalhes <br> 6. Aguarda <br>   7. Visualiza as estatísticas
 Fluxo   Alternativo | -
-Fluxo Exceção | 3a- Caso o   usuário não tenha cadastro retorna mensagem de erro   3b- Caso o   usuário não tenha email confirmado, retorna mensagem de erro
+Fluxo Exceção | 3a- Caso o usuário não tenha cadastro retorna mensagem de erro <br> 3b- Caso o usuário não tenha email confirmado, retorna mensagem de erro.
 
 
 
