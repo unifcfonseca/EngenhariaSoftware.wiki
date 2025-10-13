@@ -6560,7 +6560,7 @@ table.MsoTableGrid
 <!--StartFragment-->
 
 
-Identificação | UC-07 Loginvde usuário
+Identificação | UC-07 Login de usuário
 -- | --
 Função | Condição para que qualquer um (professor ou aluno) possa acessar e utilizar a plataforma
 Atores | Aluno, Professor
