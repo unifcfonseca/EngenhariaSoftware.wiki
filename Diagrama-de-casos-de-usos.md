@@ -4690,13 +4690,13 @@ table.MsoTableGrid
 
 Identificação | UC-05 Pesquisa de videoaulas por filtro de matérias
 -- | --
-Função | Para que tanto os alunos quantos os professores possam encontrar as videoaulas de maneira rápida, organizada e direta
+Função | Pesquisar vídeo aulas e filtrar a busca para tópicos específicos
 Atores | Aluno, Professor
 Pré-condição | Estar logado
 Pós-condição |  -
-Fluxo   principal | 1- Usuário acessa o botão de pesquisa <br> 2- Usuário tem acesso a um botão de filtros, contendo os filtros <br> 3- Aperta o botão para buscar.
+Fluxo   principal | 1- Aluno/Professor clica no botão de pesquisa <br> 2- Aluno/Professor clica no botão de filtros, contendo os filtros de data, faculdade, matéria <br> 3- Clica no botão para buscar.
 Fluxo   Alternativo | - 
-Fluxo Exceção | 3a- Caso não tenha resultados encontrados, avisa “sem resultados”
+Fluxo Exceção | 3a- Caso não tenha resultados encontrados, avisa “sem resultados”.|
 
 
 
