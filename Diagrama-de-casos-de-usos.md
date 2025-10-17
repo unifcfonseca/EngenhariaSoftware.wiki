@@ -2805,13 +2805,13 @@ table.MsoTableGrid
 
 Identificação | UC-03 Edição de videoaula
 -- | --
-Função | Caso o professor identifique que existe um problema, inconsistência ou simplesmente queira mudar algo em seu conteúdo já adicionado, ele pode atualizar
+Função | Atualizar uma aula já existente 
 Atores | Professor
-Pré-condição | Ser um professor cadastrado e logado
+Pré-condição | Ser um professor cadastrado e logado e ter uma videoaula postada
 Pós-condição | Aula fica acessível na plataforma com as novas a alterações
-Fluxo   principal | 1-Usuário do tipo “professor” tem um botão no topo do “minhas aulas” <br> 2- Ao acessar todas suas aulas são listadas com 2 botões, “editar”, “excluir” <br> 3- Ao apertar para editar tem um formulário similar ao de upload, com os campos: <br> - Título da aula <br> - Descrição da aula <br> - Matéria da aula <br> - Exercícios (opcionais) <br>  - O vídeo contendo a aula <br> 4- O usuário envia os dados com o botão “enviar”
+Fluxo   principal | 1-Usuário do tipo “professor” clica no botão “minhas aulas” <br> 2- O sistema disponibiliza todas as aulas do professor <br> 3- Ao acessar todas suas aulas são listadas com 2 botões, “editar”, “excluir” <br> 4- Ao apertar para editar tem um formulário similar ao de upload, com os campos: <br> - Título da aula <br> - Descrição da aula <br> - Matéria da aula <br> - Exercícios (opcionais) <br>  - O vídeo contendo a aula <br> 5-O usuário envia os dados com o botão “enviar”
 Fluxo   Alternativo | - 
-Fluxo Exceção | 1a. Caso um aluno tente acessar essa página diretamente pela URL, mostra uma mensagem de acesso negado. <br> 3a. Caso o professor tente enviar algum campo obrigatório vazio retorna uma mensagem de erro. |
+Fluxo Exceção | 3a. Caso o professor tente enviar algum campo obrigatório vazio retorna uma mensagem de erro.|
 
 
 
