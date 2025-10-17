@@ -928,9 +928,14 @@ Função | Adicionar novos   usuário na plataforma para que possam consumir e a
 Atores | Aluno,   Professor
 Pré-condição | Ser aluno ou   professor de uma universidade
 Pós-condição | Acesso a   plataforma
-Fluxo   principal | 1. Usuário acessa a plataforma e seleciona a opção de cadastro. <br> 2.	Sistema envia formulário requisitando os dados de: <br>-	E-mail Institucional;<br>-	Tipo de usuário (Aluno ou Professor);<br>-	Nome completo;<br>-	Senha.<br> 3.	Usuário preenche formulário e pressiona o botão “Cadastrar-se”.<br> 4.	Sistema verifica os dados e manda um e-mail de validação. <br> 5.	Usuário valida sua conta pelo e-mail recebido. |
+Fluxo   principal | 1. Usuário acessa a plataforma e seleciona a opção de cadastro. <br> 2.	Sistema envia formulário requisitando os dados de: <br>
+-	E-mail Institucional;<br>
+-	Tipo de usuário (Aluno ou Professor);<br>
+-	Nome completo;<br>
+-	Senha.<br> 
+3.	Usuário preenche formulário e pressiona o botão “Cadastrar-se”.<br> 4.	Sistema verifica os dados e manda um e-mail de validação. <br> 5.	Usuário valida sua conta pelo e-mail recebido. |
 Fluxo   Alternativo | -
-Fluxo Exceção | 4a. Caso o usuário não tenha fornecido algum dado o sistema exibe uma mensagem de erro. <br> 4b. Caso o e-mail institucional já esteja cadastrado o sistema exibe uma mensagem de erro. <br> 4c. Caso o e-mail não exista o sistema exibe uma mensagem de erro. <br>4d. Caso o e-mail institucional não esteja ativo em uma universidade o cadastro não é concluído. <br>4e. Caso o e-mail institucional não condiz com o tipo de usuário o cadastro não é concluído. <br>5a. Caso o usuário não confirme o e-mail o cadastro não é concluído. <br>|
+Fluxo Exceção | 4a. Caso o usuário não tenha fornecido algum dado o sistema exibe uma mensagem de erro. <br> 5a. Caso o usuário não confirme o e-mail o cadastro não é concluído |
 
 
 
@@ -6566,10 +6571,9 @@ Função | Condição para que qualquer um (professor ou aluno) possa acessar e 
 Atores | Aluno, Professor
 Pré-condição | Estar cadastrado
 Pós-condição | Acesso a plataforma
-Fluxo   principal | 1. Acessar a plataforma <br> 2. O usuário fornece seu email e senha que já foram cadastrados <br> 3. O usuário envia os dados com o botão “enviar”.
+Fluxo   principal | 1- Acessar a plataforma<br/>2- A plataforma retorna a tela de login<br/>3- O usuário deve insere seus dados e envia com o botão “enviar”<br/>4- A Plataforma redireciona para a tela inicial<br/>
 Fluxo   Alternativo | -
-Fluxo Exceção | 3a- Caso o usuário não tenha cadastro retorna mensagem de erro <br> 3b- Caso o usuário não tenha email confirmado, retorna mensagem de erro.
-
+Fluxo Exceção | 3a- Usuario sem cadastro tenta fazer login<br/>4a- Plataforma retorna erro "Usuario não encontrado"<br/>5a- Plataforma continua na tela de login<br/><br/>3b- Usuario com cadastro, porem sem email confirmado tenta fazer login<br/>4b- Plataforma retorna erro "Usuario não encontrado"<br/>5b- Plataforma continua na tela de login<br/>
 
 
 <!--EndFragment-->
@@ -7502,15 +7506,16 @@ table.MsoTableGrid
 <!--StartFragment-->
 
 
+
 Identificação | UC-08 Exibir estatística
 -- | --
 Função | Condição para que um (professor) possa visualizar as estatísticas de uma aula
 Atores | Professor
-Pré-condição | Estar cadastrado
+Pré-condição | 1. Possuir cadastro de professor<br/>2. Estar logado
 Pós-condição | Acesso a plataforma
-Fluxo   principal | 1. Acessar a plataforma <br/> 2. A plataforma retorna a tela de login <br/> 3. O usuário deve insere seus dados e envia com o botão “enviar” <br/> 4. A Plataforma redireciona para a tela inicial <br/> 5. Usuário acessa a aba “minhas aulas” <br/> 6. A plataforma redireciona para a tela contendo todas as suas aulas <br/> 7. Usuário seleciona a aula que deseja visualizar as estatisticas <br/> 8. A platafomra retorna as estatisticas dessa aula <br/> 
+Fluxo   principal | 1- Plataforma esta na tela inicial<br/>2- Usuário acessa a aba “minhas aulas”<br/>3- A plataforma redireciona para a tela contendo todas as suas aulas<br/>4- Usuário seleciona a aula que deseja visualizar as estatisticas<br/>5- A plataforma retorna as estatisticas dessa aula <br/>
 Fluxo   Alternativo | -
-Fluxo Exceção | 3a. Usuario sem cadastro tenta fazer login<br/>4a. Plataforma retorna erro "Usuario não encontrado"<br/>5a. Plataforma continua na tela de login<br/><br/>3b. Usuario com cadastro, porem sem email confirmado tenta fazer login<br/>4b. Plataforma retorna erro "Usuario não encontrado"<br/>5b. Plataforma continua na tela de login<br/>
+Fluxo Exceção | -
 
 
 
