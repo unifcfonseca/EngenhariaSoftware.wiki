@@ -7504,13 +7504,13 @@ table.MsoTableGrid
 
 Identificação | UC-08 Exibir estatística
 -- | --
-Função | Condição para que um (professor) possa visualizar as exibições de uma aula
+Função | Condição para que um (professor) possa visualizar as estatísticas de uma aula
 Atores | Professor
 Pré-condição | Estar cadastrado
 Pós-condição | Acesso a plataforma
-Fluxo   principal | 1. Acessar a plataforma <br> 2. O usuário fornece seu email e senha que já foram cadastrados <br> 3. O usuário envia os dados com o botão “enviar” <br> 4. Usuário acessa a aba “minhas aulas” <br> 5. Seleciona a aula que deseja visualizar com mais detalhes <br> 6. Aguarda <br>   7. Visualiza as estatísticas
+Fluxo   principal | 1. Acessar a plataforma <br/> 2. A plataforma retorna a tela de login <br/> 3. O usuário deve insere seus dados e envia com o botão “enviar” <br/> 4. A Plataforma redireciona para a tela inicial <br/> 5. Usuário acessa a aba “minhas aulas” <br/> 6. A plataforma redireciona para a tela contendo todas as suas aulas <br/> 7. Usuário seleciona a aula que deseja visualizar as estatisticas <br/> 8. A platafomra retorna as estatisticas dessa aula <br/> 
 Fluxo   Alternativo | -
-Fluxo Exceção | 3a- Caso o usuário não tenha cadastro retorna mensagem de erro <br> 3b- Caso o usuário não tenha email confirmado, retorna mensagem de erro.
+Fluxo Exceção | 3a. Usuario sem cadastro tenta fazer login<br/>4a. Plataforma retorna erro "Usuario não encontrado"<br/>5a. Plataforma continua na tela de login<br/><br/>3b. Usuario com cadastro, porem sem email confirmado tenta fazer login<br/>4b. Plataforma retorna erro "Usuario não encontrado"<br/>5b. Plataforma continua na tela de login<br/>
 
 
 
