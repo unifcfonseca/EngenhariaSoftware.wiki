@@ -1867,9 +1867,9 @@ Função | Para que os professores possam adicionar as aulas que os alunos vão 
 Atores | Professor
 Pré-condição | Ser um professor cadastrado e logado
 Pós-condição | Aula fica acessível na plataforma
-Fluxo   principal | 1- Usuário do tipo “professor” tem um botão no topo do header “upload” <br> 2- Ao acessar o upload fornece os dados: <br>  - Título da aula <br>  - Descrição da aula <br>  - Matéria da aula <br>  - Exercícios (opcionais) <br>  - O vídeo contendo a aula <br> 3- O usuário envia os dados com o botão “enviar” |
+Fluxo   principal | 1- Usuário do tipo “professor” tem um botão no topo do header “upload” <br> 2- Ao acessar o upload o sistema fornece os dados: <br>  - Título da aula <br>  - Descrição da aula <br>  - Matéria da aula <br>  - Exercícios (opcionais) <br>  - O vídeo contendo a aula <br> 3- O usuário insere os dados nos campos correspondentes e envia clicando no botão “enviar” <br> 4- O Sistema valida os dados e sobe a aula |
 Fluxo   Alternativo | - 
-Fluxo Exceção | 1a. Caso um aluno tente acessar essa página diretamente pela URL, mostra uma mensagem de acesso negado. <br> 3a. Caso o professor não tenha adiciona algum campo obrigatório retorna uma mensagem de erro
+Fluxo Exceção | 1a. Caso um aluno tente acessar essa página diretamente pela URL, mostra uma mensagem de acesso negado. <br> 3a. Caso o professor não tenha adicionado dados em algum campo obrigatório, retorna uma mensagem de erro
 
 
 
