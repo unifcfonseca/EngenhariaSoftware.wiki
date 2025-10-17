@@ -7,6 +7,7 @@
 - RF6: O sistema deve permitir a exclusão de vídeos pelos usuários.
 - RF7: O sistema deve permitir a pesquisa de videoaulas com filtros de matéria e universidade.
 - RF8: O sistema deve permitir a visualização das videoaulas para professores e alunos.
+- RF9: O sistema deve permitir a vizualização de estattitscas de aulas na visão do professor.
 
 
 ## Requisitos Não Funcionais (RNF)
@@ -24,5 +25,5 @@
 - RT2: O sistema deve utilizar firebase.
 
 ## Regras de Negócio
-- RN1: O Usuário deve ter vinculo ativo em uma universidade. (RF1, RNF8) .
+- RN1: O Usuário deve ter vinculo ativo em uma universidade. (RF1, RNF8).
 
