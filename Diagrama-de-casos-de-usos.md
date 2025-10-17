@@ -928,12 +928,7 @@ Função | Adicionar novos usuário na plataforma para que possam consumir e adi
 Atores | Aluno, Professor
 Pré-condição | Ser aluno ou professor de uma universidade
 Pós-condição | Acesso a plataforma
-Fluxo principal | 1. Usuário acessa a plataforma e seleciona a opção de cadastro.<br> 2.Sistema envia formulário requisitando os dados de: <br>
--	E-mail Institucional;<br>
--	Tipo de usuário (Aluno ou Professor);<br>
--	Nome completo;<br>
--	Senha.<br> 
-3.Usuário preenche formulário e pressiona o botão “Cadastrar-se”.<br> 4.Sistema verifica os dados e manda um e-mail de validação. <br> 5.Usuário valida sua conta pelo e-mail recebido. |
+Fluxo principal | 1. Usuário acessa a plataforma e seleciona a opção de cadastro.<br> 2.Sistema envia formulário requisitando os dados de: <br>-	E-mail Institucional;<br>-	Tipo de usuário (Aluno ou Professor);<br>-	Nome completo;<br>-	Senha.<br> 3.Usuário preenche formulário e pressiona o botão “Cadastrar-se”.<br> 4.Sistema verifica os dados e manda um e-mail de validação. <br> 5.Usuário valida sua conta pelo e-mail recebido. |
 Fluxo   Alternativo | -
 Fluxo Exceção | 4a. Caso o usuário não tenha fornecido algum dado o sistema exibe uma mensagem de erro. <br> 5a. Caso o usuário não confirme o e-mail o cadastro não é concluído |
 
