@@ -922,7 +922,7 @@ table.MsoTableGrid
 <!--StartFragment-->
 
 
-Identificação | UC-01 Cadastro de usuário
+Identificação | UC-01 Cadastro de usuário 1
 -- | --
 Função | Adicionar novos usuário na plataforma para que possam consumir e adicionar as aulas
 Atores | Aluno, Professor
