@@ -928,14 +928,9 @@ Função | Adicionar novos   usuário na plataforma para que possam consumir e a
 Atores | Aluno,   Professor
 Pré-condição | Ser aluno ou   professor de uma universidade
 Pós-condição | Acesso a   plataforma
-Fluxo   principal | 1. Usuário acessa a plataforma e seleciona a opção de cadastro. <br> 2.	Sistema envia formulário requisitando os dados de: <br>
--	E-mail Institucional;<br>
--	Tipo de usuário (Aluno ou Professor);<br>
--	Nome completo;<br>
--	Senha.<br> 
-3.	Usuário preenche formulário e pressiona o botão “Cadastrar-se”.<br> 4.	Sistema verifica os dados e manda um e-mail de validação. <br> 5.	Usuário valida sua conta pelo e-mail recebido. |
+Fluxo   principal | 1. Usuário acessa a plataforma e seleciona a opção de cadastro. <br> 2.	Sistema envia formulário requisitando os dados de: <br>-	E-mail Institucional;<br>-	Tipo de usuário (Aluno ou Professor);<br>-	Nome completo;<br>-	Senha.<br> 3.	Usuário preenche formulário e pressiona o botão “Cadastrar-se”.<br> 4.	Sistema verifica os dados e manda um e-mail de validação. <br> 5.	Usuário valida sua conta pelo e-mail recebido. |
 Fluxo   Alternativo | -
-Fluxo Exceção | 4a. Caso o usuário não tenha fornecido algum dado o sistema exibe uma mensagem de erro. <br> 5a. Caso o usuário não confirme o e-mail o cadastro não é concluído |
+Fluxo Exceção | 4a. Caso o usuário não tenha fornecido algum dado o sistema exibe uma mensagem de erro. <br> 4b. Caso o e-mail institucional já esteja cadastrado o sistema exibe uma mensagem de erro. <br> 4c. Caso o e-mail não exista o sistema exibe uma mensagem de erro. <br>4d. Caso o e-mail institucional não esteja ativo em uma universidade o cadastro não é concluído. <br>4e. Caso o e-mail institucional não condiz com o tipo de usuário o cadastro não é concluído. <br>5a. Caso o usuário não confirme o e-mail o cadastro não é concluído. <br>|
 
 
 
