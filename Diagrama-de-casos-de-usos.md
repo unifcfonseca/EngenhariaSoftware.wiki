@@ -1863,13 +1863,13 @@ table.MsoTableGrid
 
 Identificação | UC-02 Upload de videoaula
 -- | --
-Função | Para que os professores possam adicionar as aulas que os alunos vão consumir na plataforma
+Função | Adicionar novas aulas na plataforma
 Atores | Professor
 Pré-condição | Ser um professor cadastrado e logado
 Pós-condição | Aula fica acessível na plataforma
-Fluxo   principal | 1- Usuário do tipo “professor” tem um botão no topo do header “upload” <br> 2- Ao acessar o upload o sistema fornece os dados: <br>  - Título da aula <br>  - Descrição da aula <br>  - Matéria da aula <br>  - Exercícios (opcionais) <br>  - O vídeo contendo a aula <br> 3- O usuário insere os dados nos campos correspondentes e envia clicando no botão “enviar” <br> 4- O Sistema valida os dados e sobe a aula |
+Fluxo   principal | 1- Usuário do tipo “professor” acessa a função pelo botão “upload” <br> 2- Sistema requisita os dados: <br>  - Título da aula <br>  - Descrição da aula <br>  - Matéria da aula <br>  - Exercícios (opcionais) <br>  - O vídeo contendo a aula <br> 3- O usuário insere os dados nos campos correspondentes e os envia clicando no botão “enviar” <br> 4- Sistema valida os dados e sobe a aula |
 Fluxo   Alternativo | - 
-Fluxo Exceção | 1a. Caso um aluno tente acessar essa página diretamente pela URL, mostra uma mensagem de acesso negado. <br> 3a. Caso o professor não tenha adicionado dados em algum campo obrigatório, retorna uma mensagem de erro
+Fluxo Exceção | 1a. Caso o usuário "aluno" tente acessar essa página diretamente pela URL, o sistema envia uma mensagem na tela "acesso negado" <br> 3a. Caso o professor não tenha adicionado dados em algum campo obrigatório, retorna uma mensagem de erro
 
 
 
@@ -3746,13 +3746,13 @@ table.MsoTableGrid
 
 Identificação | UC-04 Exclusão de videoaula
 -- | --
-Função | Caso o professor deseje excluir algum conteúdo que foi adicionado por ele de maneira irreversível
+Função | Excluir uma aula já existente
 Atores | Professor
 Pré-condição | Ser um professor cadastrado e logado
 Pós-condição | A aula deixa de estar disponível na plataforma
-Fluxo   principal | 1- Usuário do tipo “professor” tem um botão no topo do “minhas aulas” <br> 2- Ao acessar todas suas aulas são listadas com 2   botões, “editar”, “excluir” <br> 3- Ao apertar para excluir aparece uma mensagem de confirmação
+Fluxo   principal | 1- Usuário do tipo “professor” acessa a função clicando no botão “minhas aulas” <br> 2- Sistema fornece 2 botões, “editar” e “excluir” <br> 3- Usuário pressiona o botão "excluir" <br> 4- Sistema envia uma mensagem de confirmação <br> 5- Usuário confirma
 Fluxo   Alternativo | - 
-Fluxo Exceção | 1a- Caso um aluno tente acessar essa página diretamente pela URL, mostra uma mensagem de acesso negado.
+Fluxo Exceção | 1a- Caso um aluno tente acessar essa página diretamente pela URL, o sistema envia uma mensagem de acesso negado.
 
 
 
@@ -6566,7 +6566,7 @@ Função | Condição para que qualquer um (professor ou aluno) possa acessar e 
 Atores | Aluno, Professor
 Pré-condição | Estar cadastrado
 Pós-condição | Acesso a plataforma
-Fluxo   principal | 1- Acessar a plataforma<br/>2- A plataforma retorna a tela de login<br/>3- O usuário deve insere seus dados e envia com o botão “enviar”<br/>4- A Plataforma redireciona para a tela inicial<br/>
+Fluxo   principal | 1- Acessar a plataforma<br/>2- A plataforma retorna a tela de login<br/>3- O usuário insere seus dados e envia com o botão “enviar”<br/>4- A Plataforma redireciona para a tela inicial<br/>
 Fluxo   Alternativo | -
 Fluxo Exceção | 3a- Usuario sem cadastro tenta fazer login<br/>4a- Plataforma retorna erro "Usuario não encontrado"<br/>5a- Plataforma continua na tela de login<br/><br/>3b- Usuario com cadastro, porem sem email confirmado tenta fazer login<br/>4b- Plataforma retorna erro "Usuario não encontrado"<br/>5b- Plataforma continua na tela de login<br/>
 
