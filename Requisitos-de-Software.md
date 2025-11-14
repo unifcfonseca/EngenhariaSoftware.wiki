@@ -22,7 +22,7 @@
 
 ## Restrições Técnicas 
 - RT1: O sistema deve ser desenvolvido em Python, html e css.
-- RT2: O sistema deve utilizar firebase.
+- RT2: O sistema deve utilizar SQLite3.
 
 ## Regras de Negócio
 - RN1: O Usuário deve ter vinculo ativo em uma universidade. (RF1, RNF8).
